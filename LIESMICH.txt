@@ -1,0 +1,30 @@
+★ StarRace Advisor - Fan Edition ★
+Erstellt von Cristalwolf
+
+Danke fürs Herunterladen! Dieses Tool hilft dir, die Rennzeiten im Auge zu behalten und deine Pferde in Star Equestrian optimal zu managen.
+
+--- ⚠️ WICHTIG (BITTE VOR DER NUTZUNG LESEN) ⚠️ ---
+
+1. DATEIEN NICHT TRENNEN:
+   Bewahre die Datei "StarRaceAdvisor.exe" und den Ordner "data" immer zusammen im gleichen Verzeichnis auf (z.B. in einem Ordner auf dem Desktop).
+   Wenn du nur die .exe-Datei verschiebst und den Ordner "data" zurücklässt, sind deine gespeicherten Pferde weg!
+
+2. VERKNÜPFUNG ERSTELLEN:
+   Das Programm fragt beim ersten Start automatisch, ob eine Verknüpfung auf dem Desktop erstellt werden soll. Klicke einfach auf "Ja".
+   Falls nicht: Rechtsklick auf die .exe -> "Senden an" -> "Desktop (Verknüpfung erstellen)".
+
+3. HINWEIS ZUM ANTIVIRUS:
+   Da ich eine unabhängige Entwicklerin bin (Fan-Projekt) und keine große Firma, könnte Windows oder dein Antivirus-Programm diese Datei als "Unbekannt" einstufen.
+   Dies ist ein häufiger "falscher Alarm" bei Tools, die mit Python erstellt wurden. Die Datei ist sicher und virenfrei.
+
+--- ANLEITUNG ---
+1. Öffne das Programm.
+2. Gehe zum Tab "CONFIG" und trage die Eigenschaften (Traits) der Rennstrecke ein, die gerade im Spiel aktiv ist.
+3. Gehe zum Tab "STABLE" (Stall) und registriere deine Pferde (Name, Rasse, Persönlichkeit, Traits).
+4. Gehe zurück zum "DASHBOARD". Dort siehst du den Timer für das nächste Rennen und welches deiner Pferde am besten geeignet ist!
+
+Viel Erfolg beim Rennen! 🐺💜
+
+Contact: cristalwolf.artista@gmail.com
+Donations: https://ko-fi.com/cristalwolf
+My GitHub: https://github.com/cristalwolffff

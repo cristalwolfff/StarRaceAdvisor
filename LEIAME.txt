@@ -1,0 +1,31 @@
+★ StarRace Advisor - Fan Edition ★
+Criado por Cristalwolf
+
+Obrigada por baixar! Esta ferramenta vai te ajudar a gerenciar seus cavalos e saber a hora exata das corridas no Star Equestrian.
+
+--- ⚠️ IMPORTANTE (LEIA ANTES DE USAR) ⚠️ ---
+
+1. NÃO SEPARE OS ARQUIVOS:
+   Mantenha o "StarRaceAdvisor.exe" e a pasta "data" sempre juntos na mesma pasta.
+   Se você mover apenas o ícone do executável para outro lugar, seus dados salvos (cavalos cadastrados) não serão carregados.
+
+2. COMO CRIAR ATALHO:
+   Se quiser um ícone na Área de Trabalho:
+   - Clique com o botão direito no "StarRaceAdvisor.exe".
+   - Vá em "Enviar para" -> "Área de Trabalho (criar atalho)".
+
+3. FALSO POSITIVO (ANTIVÍRUS):
+   Como sou uma desenvolvedora independente e não uma grande empresa, o Windows pode perguntar se o arquivo é seguro.
+   Isso é normal para programas feitos em Python/PyInstaller. Pode permitir a execução sem medo.
+
+--- COMO USAR ---
+1. Abra o programa.
+2. Na primeira vez, ele vai perguntar se você quer criar um atalho. Diga "Sim".
+3. Vá na aba "CONFIG" e configure os traços da pista atual do jogo.
+4. Vá na aba "STABLE" e cadastre seus cavalos.
+5. Volte para o "DASHBOARD" e veja qual cavalo é o melhor para a próxima corrida!
+
+Bom jogo! 🐺💜
+Contato: cristalwolf.artista@gmail.com
+Doações: https://ko-fi.com/cristalwolf
+Meu GitHub: https://github.com/cristalwolffff
