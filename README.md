@@ -38,4 +38,7 @@ I create and maintain this tool for free in my spare time. If it helps you win r
 [<img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" height="36">](https://ko-fi.com/cristalwolf)
 
 ---
-*Created with 💜 by Cristalwolf*
+
+*Developed by [Cristalwolf](https://github.com/cristalwolfff) // MarTech Engineer*
+
+```
